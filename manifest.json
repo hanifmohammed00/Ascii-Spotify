@@ -2,6 +2,7 @@
   {
     "name": "Ascii-Spotify",
     "description": "A full-screen spinning disco ball made of randomizing ASCII glyphs, with the Spotify logo silhouette punched out in white. Click it to explode into your home page.",
+    "preview": "preview.png",
     "main": "ascii-spotify.js",
     "readme": "https://raw.githubusercontent.com/hanifmohammed00/Ascii-Spotify/main/README.md",
     "authors": [
