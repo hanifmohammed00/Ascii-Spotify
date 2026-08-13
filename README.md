@@ -85,3 +85,7 @@ Then delete the three files from `~/.config/spicetify/Extensions/` if you don't 
 
 - This is a personal/unofficial extension, not affiliated with or endorsed by Spotify.
 - Built with [Three.js](https://threejs.org) (bundled, r128 UMD build) and [GSAP](https://gsap.com) (bundled).
+
+## License
+
+[MIT](LICENSE)
